@@ -1,7 +1,11 @@
-<p align="center">
+<div align="center">
+
 <img src="https://raw.githubusercontent.com/BillyGalbreath/VS-LiveMap/master/web/public/images/og.png" width="600" alt="LiveMap" />
-</p>
 
+# LiveMap
 
-_<p align="center">Wiki is a work in progress</p>_
-<p align="center">Use the sidebar links for detailed information</p>
+_Wiki is a work in progress_
+
+Use the sidebar links for detailed information
+
+</div>
