@@ -1,4 +1,3 @@
----
 **Basics**:
 - [[Installation]]
 - [[Commands]]
@@ -29,4 +28,3 @@
     * [[Fill Options]]
     * [[Tooltip Options]]
     * [[Popup Options]]
----
