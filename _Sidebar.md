@@ -1,3 +1,4 @@
+---
 **Basics**:
 - [[Installation]]
 - [[Commands]]
@@ -7,7 +8,7 @@
   - [[External Server]]
   - [[Reverse Proxy]]
 - [[Common Questions]]
-
+---
 **Advanced**:
 - [[Marker API]]
   * [[Marker Layers]]
@@ -28,3 +29,4 @@
     * [[Fill Options]]
     * [[Tooltip Options]]
     * [[Popup Options]]
+---
