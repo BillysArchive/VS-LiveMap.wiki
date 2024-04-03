@@ -1,1 +1,1 @@
-<div align="center">&copy;2024 by BillyGalbreath</div>
+<div align="center">LiveMap &copy;2024 by BillyGalbreath</div>
