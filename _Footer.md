@@ -1,1 +1,1 @@
-<sup>&copy;2024 by BillyGalbreath</sup>
+<div align="center"><sup>&copy;2024 by BillyGalbreath</sup></div>
