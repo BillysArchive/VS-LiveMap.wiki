@@ -1,0 +1,1 @@
+<sup>&copy;2024 by BillyGalbreath</sup>
