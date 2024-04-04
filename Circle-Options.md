@@ -2,9 +2,9 @@ Options for drawing circles on the map.
 
 ### Object
 
-| key| type | default |
-|-----|-----|-----|
-| radius | number | `10` |
+| key| type | default | description |
+|-----|-----|-----|-----|
+| radius | number | `10` | Radius of the circle, in meters |
 
 More options:
 * [[Path Options]]
