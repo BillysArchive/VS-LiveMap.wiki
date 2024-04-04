@@ -32,3 +32,6 @@
     - [[Fill Options]]
     - [[Tooltip Options]]
     - [[Popup Options]]
+    - [[Path Options]]
+    - [[Interactive Layer Options]]
+    - [[Layer Options]]
