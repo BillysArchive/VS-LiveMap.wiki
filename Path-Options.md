@@ -1,4 +1,6 @@
-Path is an abstract class that contains options and constants shared between vector overlays (Circle, Ellipse, Polygon, Polyline, and Rectangle).
+[Path](https://leafletjs.com/reference.html#path) is an abstract class that contains options and constants shared between vector overlays.
+
+Used in [[Circle Marker]], [[Ellipse Marker]], [[Polygon Marker]], [[Polyline Marker]], and [[Rectangle Marker]]
 
 ### Object
 
