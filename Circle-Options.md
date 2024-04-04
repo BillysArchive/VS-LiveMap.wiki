@@ -1,0 +1,35 @@
+Options for drawing circles on the map.
+
+### Object
+
+| key| type | default |
+|-----|-----|-----|
+| radius | number | `10` |
+
+More options:
+* [[Path Options]]
+* [[Interactive Layer Options]]
+* [[Layer Options]]
+
+### Example
+Sample green circle at world center with radius of 20 blocks.
+
+```json
+{
+  "type": "circle",
+  "point": [512000, 512000],
+  "options": {
+    "radius": 20,
+    "color": "#00FF00"
+  },
+  "tooltip": {
+    "content": "Tooltip text",
+    "direction": "top"
+  }
+}
+```
+
+### What it looks like
+
+![image](https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/1944e32d-6a32-4b50-906b-0b3d8cf3372a)
+
