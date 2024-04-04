@@ -1,4 +1,4 @@
-Some [Layer](https://leafletjs.com/reference.html#layer)s can be made interactive - when the user interacts with such a layer, mouse events like click and mouseover can be handled.
+Some [Layers](https://leafletjs.com/reference.html#layer) can be made interactive - when the user interacts with such a layer, mouse events like click and mouseover can be handled.
 
 ### Object
 
