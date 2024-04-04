@@ -2,13 +2,13 @@ The circle marker is used to draw circles on the map.
 
 ### Object
 
-| key| type | description|
-|-----|-----|-----|
-| type | string | type identifier for marker `circle` |
-| point | PointTuple | |
-| options | CircleOptions | |
-| tooltip | TooltipOptions | |
-| popup | PopupOptions | |
+| key| type | default | description |
+|-----|-----|-----|-----|
+| type | string | `'circle'` | type identifier for marker |
+| point | PointTuple | | |
+| options | [[Circle Options]] | | |
+| tooltip | [[Tooltip Options]] | | |
+| popup | [[Popup Options]] | | |
 
 ### Example
 Sample green circle at world center with radius of 20 blocks.
