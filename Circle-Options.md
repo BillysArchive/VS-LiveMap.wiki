@@ -28,7 +28,7 @@ Sample green circle at world center with radius of 20 blocks.
         "color": "#00FF00"
       },
       "tooltip": {
-        "content": "Tooltip text",
+        "content": "This is a green circle",
         "direction": "top"
       }
     }
