@@ -29,7 +29,8 @@ Sample green circle at world center with radius of 20 blocks.
       },
       "tooltip": {
         "content": "This is a green circle",
-        "direction": "top"
+        "direction": "top",
+        "offset": [0,-20]
       }
     }
   ]
