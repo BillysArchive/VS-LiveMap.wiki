@@ -23,7 +23,11 @@ Sample green circle at world center with radius of 20 blocks.
   "markers": [
     {
       "type": "circle",
-      "point": [512000, 512000]
+      "point": [512000, 512000],
+      "options": {
+        "radius": 50,
+        "color": "red"
+      }
     },
     {
       "type": "rectangle",
