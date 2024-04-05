@@ -27,8 +27,12 @@ Sample green circle at world center with radius of 20 blocks.
     },
     {
       "type": "rectangle",
-      "point": [[512000, 512000], [512100, 512100]]
+      "points": [[512000, 512000], [512100, 512100]]
     }
   ]
 }
 ```
+
+### What it looks like
+
+![image](https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/02811b14-fb78-4fea-8949-94ce5b1bbbf7)
