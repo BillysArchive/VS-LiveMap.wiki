@@ -1,6 +1,6 @@
 The circle marker is used to draw circles on the map.
 
-### Object
+### Circle
 
 | key| type | default | description |
 |-----|-----|-----|-----|
@@ -9,6 +9,19 @@ The circle marker is used to draw circles on the map.
 | options | [[Circle Options]] | | |
 | tooltip | [[Tooltip Options]] | | |
 | popup | [[Popup Options]] | | |
+
+### Options
+
+| key| type | default | description |
+|-----|-----|-----|-----|
+| radius | number | `10` | Radius of the circle, in meters |
+
+More options:
+* [[Path Options]]
+* [[Interactive Layer Options]]
+* [[Layer Options]]
+* [[Tooltip Options]]
+* [[Popup Options]]
 
 ### Example
 Sample green circle at world center with radius of 20 blocks.
