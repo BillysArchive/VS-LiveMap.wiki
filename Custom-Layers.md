@@ -39,4 +39,4 @@ Sample green circle at world center with radius of 20 blocks.
 
 ### What it looks like
 
-![image](https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/cabba594-eb23-4350-8255-e17644cb121d)
+![image](https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/2398dddd-7894-4bb2-ab04-e7dd82dad42e)
