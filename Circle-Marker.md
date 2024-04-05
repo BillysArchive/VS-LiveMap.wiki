@@ -6,7 +6,7 @@ The circle marker is used to draw circles on the map.
 |-----|-----|-----|-----|
 | type | string | `'circle'` | type identifier for marker |
 | point | PointTuple | | |
-| options | [[Circle Options]] | | |
+| options | [Circle Marker](Circle-Marker#options) | | |
 | tooltip | [[Tooltip Options]] | | |
 | popup | [[Popup Options]] | | |
 
@@ -20,8 +20,6 @@ More options:
 * [[Path Options]]
 * [[Interactive Layer Options]]
 * [[Layer Options]]
-* [[Tooltip Options]]
-* [[Popup Options]]
 
 ### Example
 Sample green circle at world center with radius of 20 blocks.
