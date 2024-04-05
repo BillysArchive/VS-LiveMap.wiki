@@ -15,16 +15,22 @@ Sample green circle at world center with radius of 20 blocks.
 
 ```json
 {
-  "type": "circle",
-  "point": [512000, 512000],
-  "options": {
-    "radius": 20,
-    "color": "#00FF00"
-  },
-  "tooltip": {
-    "content": "Tooltip text",
-    "direction": "top"
-  }
+  "label": "Example",
+  "markers": [
+    {
+      "type": "circle",
+      "point": [512000, 512000],
+      "options": {
+        "radius": 20,
+        "color": "#00FF00"
+      },
+      "tooltip": {
+        "content": "This is a green circle",
+        "direction": "top",
+        "offset": [0,-20]
+      }
+    }
+  ]
 }
 ```
 
