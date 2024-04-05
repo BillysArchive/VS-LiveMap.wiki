@@ -10,6 +10,8 @@ More options:
 * [[Path Options]]
 * [[Interactive Layer Options]]
 * [[Layer Options]]
+* [[Tooltip Options]]
+* [[Popup Options]]
 
 ### Example
 Sample green circle at world center with radius of 20 blocks.
