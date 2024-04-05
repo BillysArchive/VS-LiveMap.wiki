@@ -15,7 +15,7 @@ Sample green circle at world center with radius of 20 blocks.
 
 ```json
 {
-  "label": "Cool POIs",
+  "label": "Cool Shapes",
   "interval": 60,
   "hidden": false,
   "options": {
