@@ -12,6 +12,8 @@ Example of the three layers (players.json, spawn.json, and claims.json) in the l
 ]
 ```
 
+See the [[File-Structure]] page to learn more.
+
 ### Custom Layer
 
 | key      | type                                         | default | description                                                                                             |
