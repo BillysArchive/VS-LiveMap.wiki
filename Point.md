@@ -1,4 +1,4 @@
-﻿A point represents x and z block coordinates on the map. These points are used to abstract away the internals of block to screen to world coordinate conversions.
+﻿A point represents x and y screen pixels or x and z block coordinates on the map. These points are used to abstract away the internals of block to screen to world coordinate conversions.
 
 ## Point
 
@@ -17,10 +17,12 @@ The next is more descriptive, letting you specify the x and z coordinates with k
 }
 ```
 
-Lastly is the Leaflet format which is the same as above, except it uses x and y as the keys.
+Lastly is the Leaflet format which is the same as above, except it uses x and y as the keys to represent the screen pixel axis.
 ```json
 {
   "x": 0,
   "y": 0
 }
 ```
+
+Any of the above can be used anywhere a point is expected (world block coordinate, screen pixel offset/anchor, etc.)

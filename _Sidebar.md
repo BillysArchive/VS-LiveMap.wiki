@@ -26,8 +26,5 @@
     - [[Polyline Marker]]
     - [[Rectangle Marker]]
 - Marker Options
-    - [[Path Options]]
-    - [[Interactive Layer Options]]
-    - [[Layer Options]]
     - [[Tooltip Options]]
     - [[Popup Options]]
