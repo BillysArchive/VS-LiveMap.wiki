@@ -19,4 +19,4 @@ You might notice that your map is empty at this point, and this is normal. The s
 
 The fullrender may take a while depending on the size of your world, so be patient. You can enable debug logs in the livemap.yml config if you'd like to watch the progress.
 
-You are now running the map using the built-in [[Internal Server]]. If you already have an external web server (or want to add one) follow the [[External Server]] instructions.
+You are now running the map using the built-in [[Internal Server]]. If you already have an external web server (or want to add one) follow the [[External Server]] instructions. It is also possible to run both using an external server to [[Reverse Proxy]] the internal server.
