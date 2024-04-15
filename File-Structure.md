@@ -7,7 +7,7 @@ There may be more files than listed here, but these are the bare minimum needed 
 └─📁Mods
    ├─🗃️livemap.zip
   📁ModConfig
-   ├─📝livemap.yml
+   ├─📝<a href="Livemap-Yml">livemap.yml</a>
   📁ModData
    └─📁17e31d08-ce71-4ea6-9c64-708c3949f275
       └─📁LiveMap
