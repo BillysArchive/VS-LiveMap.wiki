@@ -1,3 +1,5 @@
+[[Home]]
+
 **Basics**:
 
 - [[Installation]]
