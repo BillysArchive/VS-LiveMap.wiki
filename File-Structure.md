@@ -22,5 +22,5 @@ There may be more files than listed here, but these are the bare minimum needed 
        │  ├─📝index.html
        │  ├─📝livemap.css
        │  └─📝livemap.js
-       └─── colormap.yml
+       └─ 📝colormap.yml
 </pre>
