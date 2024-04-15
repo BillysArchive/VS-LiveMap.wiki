@@ -2,16 +2,16 @@
 
 ## Icon
 
-| key     | type                               | default  | description                                                               |
-|---------|------------------------------------|----------|---------------------------------------------------------------------------|
-| type    | string                             | `'icon'` | **(required)** Type identifier for marker                                 |
-| id      | string                             | `null`   | **(required)** Unique id for the the icon                                 |
-| point   | [[Point]]                          | `null`   | **(required)** Absolute world coordinate for icon (not relative to spawn) |
-| options | [Icon Marker](Icon-Marker#options) |          |                                                                           |
-| tooltip | [[Tooltip Options]]                |          |                                                                           |
-| popup   | [[Popup Options]]                  |          |                                                                           |
+| key     | type                                     | default  | description                                                               |
+|---------|------------------------------------------|----------|---------------------------------------------------------------------------|
+| type    | string                                   | `'icon'` | **(required)** Type identifier for marker                                 |
+| id      | string                                   | `null`   | **(required)** Unique id for the the icon                                 |
+| point   | [[Point]]                                | `null`   | **(required)** Absolute world coordinate for icon (not relative to spawn) |
+| options | [Icon Options](Icon-Marker#icon-options) |          |                                                                           |
+| tooltip | [[Tooltip Options]]                      |          |                                                                           |
+| popup   | [[Popup Options]]                        |          |                                                                           |
 
-## Options
+## Icon Options
 
 | key             | type      | default         | description                                                                                                                                                                                                                                                                                                                                           |
 |-----------------|-----------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -49,7 +49,7 @@ More options:
 * [[Interactive Layer Options]]
 * [[Layer Options]]
 
-## Example
+## Icon Example
 
 Sample of a spawn icon.
 

@@ -2,16 +2,16 @@ The circle marker is used to draw circles on the map.
 
 ## Circle
 
-| key     | type                                   | default    | description                                                               |
-|---------|----------------------------------------|------------|---------------------------------------------------------------------------|
-| type    | string                                 | `'circle'` | **(required)** Type identifier for marker                                 |
-| id      | string                                 | `null`     | **(required)** Unique id for the icon                                     |
-| point   | [[Point]]                              | `null`     | **(required)** Absolute world coordinate for icon (not relative to spawn) |
-| options | [Circle Marker](Circle-Marker#options) |            |                                                                           |
-| tooltip | [[Tooltip Options]]                    |            |                                                                           |
-| popup   | [[Popup Options]]                      |            |                                                                           |
+| key     | type                                           | default    | description                                                               |
+|---------|------------------------------------------------|------------|---------------------------------------------------------------------------|
+| type    | string                                         | `'circle'` | **(required)** Type identifier for marker                                 |
+| id      | string                                         | `null`     | **(required)** Unique id for the icon                                     |
+| point   | [[Point]]                                      | `null`     | **(required)** Absolute world coordinate for icon (not relative to spawn) |
+| options | [Circle Options](Circle-Marker#circle-options) |            |                                                                           |
+| tooltip | [[Tooltip Options]]                            |            |                                                                           |
+| popup   | [[Popup Options]]                              |            |                                                                           |
 
-## Options
+## Circle Options
 
 | key    | type   | default | description                     |
 |--------|--------|---------|---------------------------------|
@@ -23,7 +23,7 @@ More options:
 * [[Interactive Layer Options]]
 * [[Layer Options]]
 
-## Example
+## Circle Example
 
 Sample green circle at world center with radius of 20 blocks.
 
