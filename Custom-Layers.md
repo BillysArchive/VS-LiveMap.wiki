@@ -1,6 +1,16 @@
 You have the ability to add your own custom layers. Each layer is a json file that contains markers to be displayed on the map.
 
-Layer json files are location in `ModConfig/world-id/LiveMap/web/data/markers/` and each layer will need an entry in `ModConfig/world-id/LiveMap/web/data/settings.json`
+Layer json files are location in `ModConfig/world-id/LiveMap/web/data/markers/` and each layer will need an entry in `ModConfig/world-id/LiveMap/web/data/settings.json`. The entry will be the layer's filename without the .json extension.
+
+Example of the three layers (players.json, spawn.json, and claims.json) in the layers array in settings.json would look like this:
+
+```json
+"markers": [
+  "players",
+  "spawn",
+  "test"
+]
+```
 
 ### Custom Layer
 
