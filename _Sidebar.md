@@ -18,7 +18,7 @@
     - [[Traders Layer]]
     - [[Translocators Layer]]
     - [[Custom Layers]]
-- [[Marker Types]]
+- Marker Types
     - [[Circle Marker]]
     - [[Ellipse Marker]]
     - [[Icon Marker]]
