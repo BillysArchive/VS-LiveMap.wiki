@@ -2,20 +2,20 @@ The circle marker is used to draw circles on the map.
 
 ## Circle
 
-| key     | type                                           | default    | description                                                               |
-|---------|------------------------------------------------|------------|---------------------------------------------------------------------------|
-| type    | string                                         | `'circle'` | **(required)** Type identifier for marker                                 |
-| id      | string                                         | `null`     | **(required)** Unique id for the icon                                     |
-| point   | [[Point]]                                      | `null`     | **(required)** Absolute world coordinate for icon (not relative to spawn) |
-| options | [Circle Options](Circle-Marker#circle-options) | `null`     | Optional settings for the icon                                            |
-| tooltip | [[Tooltip Options]]                            | `null`     | Optional tooltip settings for the icon                                    |
-| popup   | [[Popup Options]]                              | `null`     | Optional popup settings for the icon                                      |
+| key     | type                                           | default    | description                                                                 |
+|---------|------------------------------------------------|------------|-----------------------------------------------------------------------------|
+| type    | string                                         | `'circle'` | **(required)** Type identifier for marker                                   |
+| id      | string                                         | `null`     | **(required)** Unique id for the circle                                     |
+| point   | [[Point]]                                      | `null`     | **(required)** Absolute world coordinate for circle (not relative to spawn) |
+| options | [Circle Options](Circle-Marker#circle-options) | `null`     | Optional settings for the circle                                            |
+| tooltip | [[Tooltip Options]]                            | `null`     | Optional tooltip settings for the circle                                    |
+| popup   | [[Popup Options]]                              | `null`     | Optional popup settings for the circle                                      |
 
 ## Circle Options
 
 | key                 | type    | default         | description                                                                                                                                                                                      |
 |---------------------|---------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| radius              | number  | `10`            | Radius of the circle, in meters                                                                                                                                                                  |
+| radius              | number  | `10`            | Radius of the circle, in blocks                                                                                                                                                                  |
 | stroke              | boolean | `true`          | Whether to draw stroke along the path. Set it to false to disable borders on polygons or circles                                                                                                 |
 | color               | string  | `'#3388FF'`     | Stroke color                                                                                                                                                                                     |
 | weight              | number  | `3`             | Stroke width in pixels                                                                                                                                                                           |
