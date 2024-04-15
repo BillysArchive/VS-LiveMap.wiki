@@ -1,5 +1,7 @@
 [[Home]]
 
+---
+
 **Basics**:
 
 - [[Installation]]
@@ -12,6 +14,7 @@
 - [[Common Questions]]
 
 ---
+
 **Advanced**:
 
 - Marker Layers
