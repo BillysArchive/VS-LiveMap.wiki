@@ -2,35 +2,43 @@ The circle marker is used to draw circles on the map.
 
 ## Circle
 
-| key| type | default | description |
-|-----|-----|-----|-----|
-| type | string | `'circle'` | type identifier for marker |
-| point | PointTuple | | |
-| options | [Circle Marker](Circle-Marker#options) | | |
-| tooltip | [[Tooltip Options]] | | |
-| popup | [[Popup Options]] | | |
+| key     | type                                   | default    | description                                                               |
+|---------|----------------------------------------|------------|---------------------------------------------------------------------------|
+| type    | string                                 | `'circle'` | **(required)** Type identifier for marker                                 |
+| id      | string                                 | `null`     | **(required)** Unique id for the icon                                     |
+| point   | [[Point]]                              | `null`     | **(required)** Absolute world coordinate for icon (not relative to spawn) |
+| options | [Circle Marker](Circle-Marker#options) |            |                                                                           |
+| tooltip | [[Tooltip Options]]                    |            |                                                                           |
+| popup   | [[Popup Options]]                      |            |                                                                           |
 
 ## Options
 
-| key| type | default | description |
-|-----|-----|-----|-----|
-| radius | number | `10` | Radius of the circle, in meters |
+| key    | type   | default | description                     |
+|--------|--------|---------|---------------------------------|
+| radius | number | `10`    | Radius of the circle, in meters |
 
 More options:
+
 * [[Path Options]]
 * [[Interactive Layer Options]]
 * [[Layer Options]]
 
 ## Example
+
 Sample green circle at world center with radius of 20 blocks.
 
 ```json
 {
-  "label": "Example",
+  "id": "example_marker",
+  "label": "Example Circle",
   "markers": [
     {
       "type": "circle",
-      "point": [512000, 512000],
+      "id": "unique_id_001",
+      "point": [
+        512000,
+        512000
+      ],
       "options": {
         "radius": 20,
         "color": "#00FF00"
@@ -38,7 +46,10 @@ Sample green circle at world center with radius of 20 blocks.
       "tooltip": {
         "content": "This is a green circle",
         "direction": "top",
-        "offset": [0,-20]
+        "offset": [
+          0,
+          -20
+        ]
       }
     }
   ]
