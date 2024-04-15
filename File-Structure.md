@@ -10,12 +10,12 @@ There may be more files than listed here, but these are the bare minimum needed 
        │  ├─📁data
        │  │  ├─📁markers
        │  │  │  ├─📝<em>&lt;custom layers&gt;</em>
-       │  │  │  ├─📝claims.json
-       │  │  │  ├─📝players.json
-       │  │  │  ├─📝spawn.json
-       │  │  │  ├─📝traders.json
-       │  │  │  └─📝translocators.json
-       │  │  └─📝settings.json
+       │  │  │  ├─📝<a href="Claims-Json">claims.json</a>
+       │  │  │  ├─📝<a href="Players-Json">players.json</a>
+       │  │  │  ├─📝<a href="Spawn-Json">spawn.json</a>
+       │  │  │  ├─📝<a href="Traders-Json">traders.json</a>
+       │  │  │  └─📝<a href="Translocators-Json">translocators.json</a>
+       │  │  └─📝<a href="Settings-Json">settings.json</a>
        │  ├─📁font
        │  │  ├─📝<em>&lt;web fonts&gt;</em>
        │  │  ├─📝Cousine-latin.woff2
@@ -34,8 +34,8 @@ There may be more files than listed here, but these are the bare minimum needed 
        │  ├─🖼️favicon.ico
        │  ├─📝index.html
        │  ├─📝livemap.css
-       │  ├─🗒️livemap.css.map
-       │  ├─📝livemap.js
-       │  └─🗒️livemap.js.map
-       └─ 📝colormap.yml
+       │  │ └─🗒️livemap.css.map
+       │  └─📝livemap.js
+       │     └─🗒️livemap.js.map
+       └─ 📝<a href="ColorMap-Yml">colormap.yml</a>
 </pre>
