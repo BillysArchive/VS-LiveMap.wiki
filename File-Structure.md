@@ -9,7 +9,12 @@ There may be more files than listed here, but these are the bare minimum needed 
        ├─📁web
        │  ├─📁data
        │  │  ├─📁markers
-       │  │  │  └─📝<em>&lt;custom layers&gt;</em>
+       │  │  │  ├─📝<em>&lt;custom layers&gt;</em>
+       │  │  │  ├─📝claims.json
+       │  │  │  ├─📝players.json
+       │  │  │  ├─📝spawn.json
+       │  │  │  ├─📝traders.json
+       │  │  │  └─📝translocators.json
        │  │  └─📝settings.json
        │  ├─📁font
        │  │  └─📝<em>&lt;web fonts&gt;</em>
