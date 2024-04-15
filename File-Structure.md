@@ -17,15 +17,25 @@ There may be more files than listed here, but these are the bare minimum needed 
        │  │  │  └─📝translocators.json
        │  │  └─📝settings.json
        │  ├─📁font
-       │  │  └─📝<em>&lt;web fonts&gt;</em>
+       │  │  ├─📝<em>&lt;web fonts&gt;</em>
+       │  │  ├─📝Cousine-latin.woff2
+       │  │  ├─📝Cousine-latin-ext.woff2
+       │  │  ├─📝Inter-latin.woff2
+       │  │  └─📝Inter-latin-ext.woff2
        │  ├─📁images
-       │  │  └─📝<em>&lt;standard images&gt;</em>
+       │  │  ├─🖼️<em>&lt;standard images&gt;</em>
+       │  │  ├─🖼️logo.svg
+       │  │  ├─🖼️og.webp
+       │  │  ├─🖼️sky.webp
+       │  │  └─🖼️spawn.png
        │  ├─📁tiles
-       │  │  └─📝<em>&lt;map tiles&gt;</em>
+       │  │  └─📁<em>&lt;map tiles&gt;</em>
        │  ├─📝404.html
-       │  ├─📝favicon.ico
+       │  ├─🖼️favicon.ico
        │  ├─📝index.html
        │  ├─📝livemap.css
-       │  └─📝livemap.js
+       │  ├─🗒️livemap.css.map
+       │  ├─📝livemap.js
+       │  └─🗒️livemap.js.map
        └─ 📝colormap.yml
 </pre>
