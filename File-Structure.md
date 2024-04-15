@@ -4,7 +4,7 @@ There may be more files than listed here, but these are the bare minimum needed 
 
 <pre>
 📁ModData
- └─📁17e31d08-ce71-4ea6-9c64-708c3949f275   <- your world id
+ └─📁17e31d08-ce71-4ea6-9c64-708c3949f275
     └─📁LiveMap
        ├─📁web
        │  ├─📁data
