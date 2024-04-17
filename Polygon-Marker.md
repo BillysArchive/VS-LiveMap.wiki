@@ -2,14 +2,14 @@ The polygon marker is used to draw polygons on the map.
 
 ## Polygon
 
-| key     | type                                              | default     | description                                                                  |
-|---------|---------------------------------------------------|-------------|------------------------------------------------------------------------------|
-| type    | string                                            | `'polygon'` | **(required)** Type identifier for marker                                    |
-| id      | string                                            | `null`      | **(required)** Unique id for the polygon                                     |
-| points  | [[Point]][] \| [[Point]][][] \| [[Point]][][][]   | `null`      | **(required)** Absolute world coordinate for polygon (not relative to spawn) |
-| options | [Polygon Options](Polygon-Marker#polygon-options) | `null`      | Optional settings for the polygon                                            |
-| tooltip | [[Tooltip Options]]                               | `null`      | Optional tooltip settings for the polygon                                    |
-| popup   | [[Popup Options]]                                 | `null`      | Optional popup settings for the polygon                                      |
+| key     | type                                              | default     | description                                                                                                                                                                                                                                                   |
+|---------|---------------------------------------------------|-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| type    | string                                            | `'polygon'` | **(required)** Type identifier for marker                                                                                                                                                                                                                     |
+| id      | string                                            | `null`      | **(required)** Unique id for the polygon                                                                                                                                                                                                                      |
+| points  | [[Point]][] \| [[Point]][][] \| [[Point]][][][]   | `null`      | **(required)** Absolute world coordinates for polygon(s) (not relative to spawn). This can be a point array for a simple polygon, or an array of point arrays for multiple polygons, or even an array of arrays of point arrays for even more complex options |
+| options | [Polygon Options](Polygon-Marker#polygon-options) | `null`      | Optional settings for the polygon                                                                                                                                                                                                                             |
+| tooltip | [[Tooltip Options]]                               | `null`      | Optional tooltip settings for the polygon                                                                                                                                                                                                                     |
+| popup   | [[Popup Options]]                                 | `null`      | Optional popup settings for the polygon                                                                                                                                                                                                                       |
 
 ## Polygon Options
 
@@ -46,7 +46,28 @@ Sample layer with four different kinds of polygons.
         {
             "type": "polygon",
             "id": "simple_polygon",
-            "points": [[511900, 511900],[512000, 511900],[512025, 512000],[511900, 512100],[511850, 511975]],
+            "points": [
+                [
+                    511900,
+                    511900
+                ],
+                [
+                    512000,
+                    511900
+                ],
+                [
+                    512025,
+                    512000
+                ],
+                [
+                    511900,
+                    512100
+                ],
+                [
+                    511850,
+                    511975
+                ]
+            ],
             "options": {
                 "color": "#ff0000"
             }
@@ -55,8 +76,42 @@ Sample layer with four different kinds of polygons.
             "type": "polygon",
             "id": "polygon_with_hole",
             "points": [
-                [[512100, 512100],[512200, 512100],[512225, 512200],[512100, 512300],[512050, 512175]],
-                [[512150, 512150],[512175, 512200],[512100, 512175]]
+                [
+                    [
+                        512100,
+                        512100
+                    ],
+                    [
+                        512200,
+                        512100
+                    ],
+                    [
+                        512225,
+                        512200
+                    ],
+                    [
+                        512100,
+                        512300
+                    ],
+                    [
+                        512050,
+                        512175
+                    ]
+                ],
+                [
+                    [
+                        512150,
+                        512150
+                    ],
+                    [
+                        512175,
+                        512200
+                    ],
+                    [
+                        512100,
+                        512175
+                    ]
+                ]
             ],
             "options": {
                 "color": "#00ff00"
@@ -66,8 +121,62 @@ Sample layer with four different kinds of polygons.
             "type": "polygon",
             "id": "multiple_polygons",
             "points": [
-                [[511900, 512150], [511915, 512200], [511975, 512200], [511925, 512225], [511950, 512260], [511900, 512230], [511850, 512260], [511875, 512225], [511825, 512200], [511885, 512200]],
-                [[512100, 511900], [512150, 511950], [512075, 511975]]
+                [
+                    [
+                        511900,
+                        512150
+                    ],
+                    [
+                        511915,
+                        512200
+                    ],
+                    [
+                        511975,
+                        512200
+                    ],
+                    [
+                        511925,
+                        512225
+                    ],
+                    [
+                        511950,
+                        512260
+                    ],
+                    [
+                        511900,
+                        512230
+                    ],
+                    [
+                        511850,
+                        512260
+                    ],
+                    [
+                        511875,
+                        512225
+                    ],
+                    [
+                        511825,
+                        512200
+                    ],
+                    [
+                        511885,
+                        512200
+                    ]
+                ],
+                [
+                    [
+                        512100,
+                        511900
+                    ],
+                    [
+                        512150,
+                        511950
+                    ],
+                    [
+                        512075,
+                        511975
+                    ]
+                ]
             ],
             "options": {
                 "color": "#0000ff"
@@ -78,11 +187,54 @@ Sample layer with four different kinds of polygons.
             "id": "multiple_polygons_one_with_hole",
             "points": [
                 [
-                    [[511700, 512000], [511815, 512100], [511775, 511800],[511600, 512000]],
-                    [[511700, 511900],[511770,512030],[511770, 511850]]
+                    [
+                        [
+                            511700,
+                            512000
+                        ],
+                        [
+                            511815,
+                            512100
+                        ],
+                        [
+                            511775,
+                            511800
+                        ],
+                        [
+                            511600,
+                            512000
+                        ]
+                    ],
+                    [
+                        [
+                            511700,
+                            511900
+                        ],
+                        [
+                            511770,
+                            512030
+                        ],
+                        [
+                            511770,
+                            511850
+                        ]
+                    ]
                 ],
                 [
-                    [[511900, 511700], [511950, 511750], [511875, 511775]]
+                    [
+                        [
+                            511900,
+                            511700
+                        ],
+                        [
+                            511950,
+                            511750
+                        ],
+                        [
+                            511875,
+                            511775
+                        ]
+                    ]
                 ]
             ],
             "options": {
