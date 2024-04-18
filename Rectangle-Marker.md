@@ -1,8 +1,10 @@
-<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/8da06bab-3862-4224-b060-b263f5c43312" align="right">
+<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/8da06bab-3862-4224-b060-b263f5c43312" width="300" align="right" alt="">
 
 The rectangle marker is used to draw rectangle overlays on the map.
 
 This is mostly used to show specific areas/sections of the world such as protected claims, cities, nations, etc.
+
+You can make more detailed shapes with the [[Polygon-Marker]].
 
 <br clear="right"/>
 

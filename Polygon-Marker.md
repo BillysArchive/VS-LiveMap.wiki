@@ -1,4 +1,12 @@
+<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/5fe10edf-5687-4dbb-8eac-b35994d6b5f0" width="300" align="right" alt="">
+
 The polygon marker is used to draw polygon overlays on the map.
+
+This is mostly used to show more complex shaped areas/sections of the world such as protected claims, cities, nations, etc.
+
+You can make more basic shapes with the [[Rectangle-Marker]].
+
+<br clear="right"/>
 
 ## Polygon
 
@@ -36,11 +44,11 @@ The polygon marker is used to draw polygon overlays on the map.
 
 ## Polygon Example
 
-Sample layer with four different kinds of polygons.
+A screenshot of this example is shown at the top of this page.
 
 ```json
 {
-  "id": "example_layer",
+  "id": "example_polygon_layer",
   "label": "Example Polygons",
   "markers": [
     {
@@ -92,7 +100,3 @@ Sample layer with four different kinds of polygons.
   ]
 }
 ```
-
-## What it looks like
-
-![image](https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/5fe10edf-5687-4dbb-8eac-b35994d6b5f0)

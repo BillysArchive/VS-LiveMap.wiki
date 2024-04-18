@@ -1,4 +1,10 @@
-﻿The icon marker is used to display clickable/draggable icons on the map.
+﻿<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/7b763b8b-9fde-4389-9b0d-c39279d320cf" width="300" align="right" alt="">
+
+The icon marker is used to display clickable/draggable icons on the map.
+
+This is mostly used to mark specific points in the world such as players, translocators, traders, cities, etc.
+
+<br clear="right"/>
 
 ## Icon
 
@@ -49,16 +55,16 @@
 
 ## Icon Example
 
-Sample of a spawn icon.
+A screenshot of this example is shown at the top of this page.
 
 ```json
 {
-  "id": "example_spawn",
-  "label": "Example Spawn",
+  "id": "example_icon_layer",
+  "label": "Example Icon",
   "markers": [
     {
       "type": "icon",
-      "id": "spawn_icon",
+      "id": "unique_id_001",
       "point": [512000, 512000],
       "options": {
         "iconUrl": "images/spawn.png",
@@ -74,7 +80,3 @@ Sample of a spawn icon.
   ]
 }
 ```
-
-## What it looks like
-
-![image](https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/7b763b8b-9fde-4389-9b0d-c39279d320cf)

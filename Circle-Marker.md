@@ -1,4 +1,8 @@
+<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/4a9f276a-d6ef-41e7-b6a0-0aff080337b1" width="300" align="right" alt="">
+
 The circle marker is used to draw circle overlays on the map.
+
+<br clear="right"/>
 
 ## Circle
 
@@ -35,11 +39,11 @@ The circle marker is used to draw circle overlays on the map.
 
 ## Circle Example
 
-Sample circle with radius of 20 blocks.
+A screenshot of this example is shown at the top of this page.
 
 ```json
 {
-  "id": "example_marker",
+  "id": "example_circle_marker",
   "label": "Example Circle",
   "markers": [
     {
@@ -59,7 +63,3 @@ Sample circle with radius of 20 blocks.
   ]
 }
 ```
-
-## What it looks like
-
-![image](https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/4a9f276a-d6ef-41e7-b6a0-0aff080337b1)

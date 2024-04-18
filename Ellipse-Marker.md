@@ -1,4 +1,8 @@
+<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/3b7dc5ef-a927-467f-b90b-538a241f2146" width="300" align="right" alt="">
+
 The ellipse marker is used to draw ellipse overlays on the map.
+
+<br clear="right"/>
 
 ## Ellipse
 
@@ -36,11 +40,11 @@ The ellipse marker is used to draw ellipse overlays on the map.
 
 ## Ellipse Example
 
-Sample ellipse with radii of 30x100 blocks tilted at 30-degree angle.
+A screenshot of this example is shown at the top of this page.
 
 ```json
 {
-  "id": "example_marker",
+  "id": "example_ellipse_marker",
   "label": "Example Ellipse",
   "markers": [
     {
@@ -55,7 +59,3 @@ Sample ellipse with radii of 30x100 blocks tilted at 30-degree angle.
   ]
 }
 ```
-
-## What it looks like
-
-![image](https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/3b7dc5ef-a927-467f-b90b-538a241f2146)

@@ -1,4 +1,8 @@
+<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/e3f77404-e0ac-4dfe-ac93-66d365d388b8" width="300" align="right" alt="">
+
 The polyline marker is used to draw polyline overlays on the map.
+
+<br clear="right"/>
 
 ## Polyline
 
@@ -32,11 +36,11 @@ The polyline marker is used to draw polyline overlays on the map.
 
 ## Polyline Example
 
-Sample layer with four different kinds of polylines.
+A screenshot of this example is shown at the top of this page.
 
 ```json
 {
-  "id": "example_layer",
+  "id": "example_polyline_layer",
   "label": "Example Polylines",
   "markers": [
     {
@@ -88,7 +92,3 @@ Sample layer with four different kinds of polylines.
   ]
 }
 ```
-
-## What it looks like
-
-![image](https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/e3f77404-e0ac-4dfe-ac93-66d365d388b8)
