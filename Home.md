@@ -17,9 +17,9 @@
 
 <br>
 
-|                     :warning: ${\text{\color[RGB]{255,64,64}Important}}$ :warning:                      |
-|:-------------------------------------------------------------------------------------------------------:|
-| <ins>**_This wiki is a work in progress_**</ins><br><br>Some information may be incomplete or incorrect |
+|                           :warning: ${\text{\color[RGB]{255,64,64}Important}}$ :warning:                            |
+|:-------------------------------------------------------------------------------------------------------------------:|
+| <ins>**_This wiki and project are a work in progress_**</ins><br><br>Some information may be incomplete or outdated |
 
 <br>
 
