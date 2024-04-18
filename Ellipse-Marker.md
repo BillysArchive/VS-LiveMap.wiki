@@ -40,19 +40,19 @@ Sample ellipse with radii of 30x100 blocks tilted at 30-degree angle.
 
 ```json
 {
-    "id": "example_marker",
-    "label": "Example Ellipse",
-    "markers": [
-        {
-            "type": "ellipse",
-            "id": "unique_id_001",
-            "point": [512000, 512000],
-            "options": {
-                "radii": [30, 100],
-                "tilt": 30
-            }
-        }
-    ]
+  "id": "example_marker",
+  "label": "Example Ellipse",
+  "markers": [
+    {
+      "type": "ellipse",
+      "id": "unique_id_001",
+      "point": [512000, 512000],
+      "options": {
+        "radii": [30, 100],
+        "tilt": 30
+      }
+    }
+  ]
 }
 ```
 

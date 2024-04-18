@@ -39,25 +39,25 @@ Sample of a layer containing cool shapes.
 
 ```json
 {
-    "label": "Cool Shapes",
-    "interval": 60,
-    "hidden": false,
-    "options": {
+  "label": "Cool Shapes",
+  "interval": 60,
+  "hidden": false,
+  "options": {
+  },
+  "markers": [
+    {
+      "type": "circle",
+      "point": [512000, 512000],
+      "options": {
+        "radius": 50,
+        "color": "red"
+      }
     },
-    "markers": [
-        {
-            "type": "circle",
-            "point": [512000, 512000],
-            "options": {
-                "radius": 50,
-                "color": "red"
-            }
-        },
-        {
-            "type": "rectangle",
-            "points": [[512000, 512000], [512100, 512100]]
-        }
-    ]
+    {
+      "type": "rectangle",
+      "points": [[512000, 512000], [512100, 512100]]
+    }
+  ]
 }
 ```
 

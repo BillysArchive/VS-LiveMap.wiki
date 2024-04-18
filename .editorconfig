@@ -9,5 +9,5 @@ indent_style = space
 trim_trailing_whitespace = true
 max_line_length = 9999
 
-[{*.html,*.js,*.json,*.css,*.scss,*.yml}]
+[{*.html,*.js,*.json,*.css,*.scss,*.yml,*.md}]
 indent_size = 2

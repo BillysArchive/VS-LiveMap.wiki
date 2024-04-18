@@ -30,21 +30,21 @@ Sample green circle at world center with radius of 20 blocks.
 
 ```json
 {
-    "id": "example_popup",
-    "label": "Example Popup",
-    "markers": [
-        {
-            "type": "circle",
-            "id": "unique_id_001",
-            "point": [512000, 512000],
-            "options": {
-                "radius": 20
-            },
-            "popup": {
-                "content": "This is a fancy circle"
-            }
-        }
-    ]
+  "id": "example_popup",
+  "label": "Example Popup",
+  "markers": [
+    {
+      "type": "circle",
+      "id": "unique_id_001",
+      "point": [512000, 512000],
+      "options": {
+        "radius": 20
+      },
+      "popup": {
+        "content": "This is a fancy circle"
+      }
+    }
+  ]
 }
 ```
 

@@ -40,15 +40,15 @@ Sample rectangle that's 150x100 blocks in size.
 
 ```json
 {
-    "id": "example_marker",
-    "label": "Example Rectangle",
-    "markers": [
-        {
-            "type": "rectangle",
-            "id": "unique_id_001",
-            "points": [[512000, 512000], [512150, 512100]]
-        }
-    ]
+  "id": "example_marker",
+  "label": "Example Rectangle",
+  "markers": [
+    {
+      "type": "rectangle",
+      "id": "unique_id_001",
+      "points": [[512000, 512000], [512150, 512100]]
+    }
+  ]
 }
 ```
 

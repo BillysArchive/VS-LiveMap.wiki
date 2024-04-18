@@ -53,25 +53,25 @@ Sample of a spawn icon.
 
 ```json
 {
-    "id": "example_spawn",
-    "label": "Example Spawn",
-    "markers": [
-        {
-            "type": "icon",
-            "id": "spawn_icon",
-            "point": [512000, 512000],
-            "options": {
-                "iconUrl": "images/spawn.png",
-                "iconSize": [16, 16],
-                "iconAnchor": [8, 8]
-            },
-            "tooltip": {
-                "content": "Spawn",
-                "direction": "top",
-                "offset": [0, -8]
-            }
-        }
-    ]
+  "id": "example_spawn",
+  "label": "Example Spawn",
+  "markers": [
+    {
+      "type": "icon",
+      "id": "spawn_icon",
+      "point": [512000, 512000],
+      "options": {
+        "iconUrl": "images/spawn.png",
+        "iconSize": [16, 16],
+        "iconAnchor": [8, 8]
+      },
+      "tooltip": {
+        "content": "Spawn",
+        "direction": "top",
+        "offset": [0, -8]
+      }
+    }
+  ]
 }
 ```
 

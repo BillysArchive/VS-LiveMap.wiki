@@ -39,24 +39,24 @@ Sample circle with radius of 20 blocks.
 
 ```json
 {
-    "id": "example_marker",
-    "label": "Example Circle",
-    "markers": [
-        {
-            "type": "circle",
-            "id": "unique_id_001",
-            "point": [512000, 512000],
-            "options": {
-                "radius": 20,
-                "color": "#00FF00"
-            },
-            "tooltip": {
-                "content": "This is a green circle",
-                "direction": "top",
-                "offset": [0, -20]
-            }
-        }
-    ]
+  "id": "example_marker",
+  "label": "Example Circle",
+  "markers": [
+    {
+      "type": "circle",
+      "id": "unique_id_001",
+      "point": [512000, 512000],
+      "options": {
+        "radius": 20,
+        "color": "#00FF00"
+      },
+      "tooltip": {
+        "content": "This is a green circle",
+        "direction": "top",
+        "offset": [0, -20]
+      }
+    }
+  ]
 }
 ```
 
