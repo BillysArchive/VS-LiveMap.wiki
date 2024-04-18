@@ -46,7 +46,7 @@ A screenshot of this example is shown at the top of this page.
 
 ```json
 {
-  "id": "example_marker",
+  "id": "example_rectangle_layer",
   "label": "Example Rectangle",
   "markers": [
     {
