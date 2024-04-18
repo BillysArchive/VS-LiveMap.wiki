@@ -1,7 +1,4 @@
-<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/4a9f276a-d6ef-41e7-b6a0-0aff080337b1"
-width="300" align="right"
-alt="Example json is at the bottom of the page"
-title="Example json is at the bottom of the page">
+<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/4a9f276a-d6ef-41e7-b6a0-0aff080337b1" width="300" align="right" alt="Example json is at the bottom of the page" title="Example json is at the bottom of the page">
 
 The circle marker is used to draw circle overlays on the map.
 

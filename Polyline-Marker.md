@@ -1,7 +1,4 @@
-<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/e3f77404-e0ac-4dfe-ac93-66d365d388b8"
-width="300" align="right"
-alt="Example json is at the bottom of the page"
-title="Example json is at the bottom of the page">
+<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/e3f77404-e0ac-4dfe-ac93-66d365d388b8" width="300" align="right" alt="Example json is at the bottom of the page" title="Example json is at the bottom of the page">
 
 The polyline marker is used to draw polyline overlays on the map.
 

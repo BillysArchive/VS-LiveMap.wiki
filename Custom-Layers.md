@@ -1,7 +1,4 @@
-<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/2398dddd-7894-4bb2-ab04-e7dd82dad42e"
-width="300" align="right"
-alt="Example json is at the bottom of the page"
-title="Example json is at the bottom of the page">
+<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/2398dddd-7894-4bb2-ab04-e7dd82dad42e" width="300" align="right" alt="Example json is at the bottom of the page" title="Example json is at the bottom of the page">
 
 You have the ability to add your own custom layers. Each layer is a json file that contains markers to be displayed on the map.
 

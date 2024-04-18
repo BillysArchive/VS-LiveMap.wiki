@@ -1,7 +1,4 @@
-<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/45dc29b1-3a46-4f8f-9573-66531dd6b5d5"
-width="300" align="right"
-alt="Example json is at the bottom of the page"
-title="Example json is at the bottom of the page">
+<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/45dc29b1-3a46-4f8f-9573-66531dd6b5d5" width="300" align="right" alt="Example json is at the bottom of the page" title="Example json is at the bottom of the page">
 
 The popup is used to open popups in certain places of the map.
 

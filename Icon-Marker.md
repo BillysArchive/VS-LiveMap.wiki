@@ -1,7 +1,4 @@
-﻿<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/7b763b8b-9fde-4389-9b0d-c39279d320cf"
-width="300" align="right"
-alt="Example json is at the bottom of the page"
-title="Example json is at the bottom of the page">
+﻿<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/7b763b8b-9fde-4389-9b0d-c39279d320cf" width="300" align="right" alt="Example json is at the bottom of the page" title="Example json is at the bottom of the page">
 
 The icon marker is used to display clickable/draggable icons on the map.
 

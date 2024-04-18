@@ -1,7 +1,4 @@
-<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/8da06bab-3862-4224-b060-b263f5c43312"
-width="300" align="right"
-alt="Example json is at the bottom of the page"
-title="Example json is at the bottom of the page">
+<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/8da06bab-3862-4224-b060-b263f5c43312" width="300" align="right" alt="Example json is at the bottom of the page" title="Example json is at the bottom of the page">
 
 The rectangle marker is used to draw rectangle overlays on the map.
 
