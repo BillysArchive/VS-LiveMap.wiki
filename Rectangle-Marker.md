@@ -57,7 +57,3 @@ Sample rectangle that's 150x100 blocks in size.
   ]
 }
 ```
-
-## What it looks like
-
-![image](https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/8da06bab-3862-4224-b060-b263f5c43312)
