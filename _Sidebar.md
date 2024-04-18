@@ -14,7 +14,7 @@
   - [[External Server]]
   - [[Reverse Proxy]]
 - [[File Structure]]
-- [[Common Questions]]
+- [[Common Questions (FAQ)]]
 
 ---
 
