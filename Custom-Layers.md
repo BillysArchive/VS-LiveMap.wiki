@@ -6,9 +6,9 @@ Example of the three layers (players.json, spawn.json, and claims.json) in the l
 
 ```json
 "markers": [
-  "players",
-  "spawn",
-  "test"
+"players",
+"spawn",
+"test"
 ]
 ```
 
@@ -16,22 +16,22 @@ See the [[File-Structure]] page to learn more.
 
 ### Custom Layer
 
-| key      | type                                         | default | description                                                                                             |
-|----------|----------------------------------------------|---------|---------------------------------------------------------------------------------------------------------|
-| id       | string                                       | `null`  | **(required)** Unique id for the layer                                                                  |
-| label    | string                                       | `''`    | **(required)** Display name of the layer. This will appear in the control box to toggle it's visibility |
-| interval | number                                       | '300'   | How often to update the layer's markers (in seconds)                                                    |
-| hidden   | boolean                                      | 'false' | Whether the layer is hidden by default in the control box                                               |
-| options  | [Layer Options](Custom-Layers#layer-options) | `null`  | Optional settings for the layer                                                                         |
-| defaults | Marker Options                               | `null`  | Optional marker settings to be applied to all markers in the layer                                      |
-| markers  | Markers                                      | `null`  | The array of markers to display in the layer                                                            |
+| key          | type                                         | default | description                                                                                             |
+|--------------|----------------------------------------------|---------|---------------------------------------------------------------------------------------------------------|
+| `"id"`       | string                                       | `null`  | **(required)** Unique id for the layer                                                                  |
+| `"label"`    | string                                       | `""`    | **(required)** Display name of the layer. This will appear in the control box to toggle it's visibility |
+| `"interval"` | number                                       | `300`   | How often to update the layer's markers (in seconds)                                                    |
+| `"hidden"`   | boolean                                      | `false` | Whether the layer is hidden by default in the control box                                               |
+| `"options"`  | [Layer Options](Custom-Layers#layer-options) | `null`  | Optional settings for the layer                                                                         |
+| `"defaults"` | Marker Options                               | `null`  | Optional marker settings to be applied to all markers in the layer                                      |
+| `"markers"`  | Markers                                      | `null`  | The array of markers to display in the layer                                                            |
 
 ### Layer Options
 
-| key         | type   | default         | description                                                                                                                                                                                    |
-|-------------|--------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| pane        | string | `'overlayPane'` | By default the layer will be added to the map's [overlay pane](https://leafletjs.com/reference.html#map-overlaypane). Overriding this option will cause the layer to be placed on another pane |
-| attribution | string | `null`          | String to be shown in the attribution control                                                                                                                                                  |
+| key             | type   | default         | description                                                                                                                                                                                    |
+|-----------------|--------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `"pane"`        | string | `"overlayPane"` | By default the layer will be added to the map's [overlay pane](https://leafletjs.com/reference.html#map-overlaypane). Overriding this option will cause the layer to be placed on another pane |
+| `"attribution"` | string | `null`          | String to be shown in the attribution control                                                                                                                                                  |
 
 ### Layer Example
 
@@ -39,25 +39,25 @@ Sample of a layer containing cool shapes.
 
 ```json
 {
-  "label": "Cool Shapes",
-  "interval": 60,
-  "hidden": false,
-  "options": {
-  },
-  "markers": [
-    {
-      "type": "circle",
-      "point": [512000, 512000],
-      "options": {
-        "radius": 50,
-        "color": "red"
-      }
+    "label": "Cool Shapes",
+    "interval": 60,
+    "hidden": false,
+    "options": {
     },
-    {
-      "type": "rectangle",
-      "points": [[512000, 512000], [512100, 512100]]
-    }
-  ]
+    "markers": [
+        {
+            "type": "circle",
+            "point": [512000, 512000],
+            "options": {
+                "radius": 50,
+                "color": "red"
+            }
+        },
+        {
+            "type": "rectangle",
+            "points": [[512000, 512000], [512100, 512100]]
+        }
+    ]
 }
 ```
 
