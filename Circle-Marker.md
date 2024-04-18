@@ -35,7 +35,7 @@ The circle marker is used to draw circle overlays on the map.
 
 ## Circle Example
 
-Sample green circle at world center with radius of 20 blocks.
+Sample circle with radius of 20 blocks.
 
 ```json
 {

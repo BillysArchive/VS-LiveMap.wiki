@@ -36,7 +36,7 @@ The ellipse marker is used to draw ellipse overlays on the map.
 
 ## Ellipse Example
 
-Sample green circle at world center with radius of 20 blocks.
+Sample ellipse with radii of 30x100 blocks tilted at 30-degree angle.
 
 ```json
 {
