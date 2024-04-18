@@ -37,7 +37,7 @@ Sample green circle at world center with radius of 20 blocks.
 
 ```json
 {
-  "id": "example_popup",
+  "id": "example_popup_layer",
   "label": "Example Popup",
   "markers": [
     {

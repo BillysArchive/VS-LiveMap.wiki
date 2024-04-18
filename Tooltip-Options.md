@@ -29,7 +29,7 @@ Sample green circle at world center with radius of 20 blocks.
 
 ```json
 {
-  "id": "example_tooltip",
+  "id": "example_tooltip_layer",
   "label": "Example Tooltip",
   "markers": [
     {

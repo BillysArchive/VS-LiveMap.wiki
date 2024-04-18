@@ -51,6 +51,7 @@ Sample of a layer containing cool shapes.
 
 ```json
 {
+  "id": "cool_shapes_layer",
   "label": "Cool Shapes",
   "interval": 60,
   "hidden": false,
