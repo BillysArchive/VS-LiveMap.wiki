@@ -1,4 +1,4 @@
-<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/3b7dc5ef-a927-467f-b90b-538a241f2146" width="300" align="right" alt="">
+<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/3b7dc5ef-a927-467f-b90b-538a241f2146" width="300" align="right" alt="Example json of this is at the bottom of the page">
 
 The ellipse marker is used to draw ellipse overlays on the map.
 

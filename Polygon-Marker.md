@@ -1,4 +1,4 @@
-<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/5fe10edf-5687-4dbb-8eac-b35994d6b5f0" width="300" align="right" alt="">
+<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/5fe10edf-5687-4dbb-8eac-b35994d6b5f0" width="300" align="right" alt="Example json of this is at the bottom of the page">
 
 The polygon marker is used to draw polygon overlays on the map.
 
