@@ -1,4 +1,11 @@
+<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/45dc29b1-3a46-4f8f-9573-66531dd6b5d5"
+width="300" align="right"
+alt="Example json is at the bottom of the page"
+title="Example json is at the bottom of the page">
+
 The popup is used to open popups in certain places of the map.
+
+<br clear="right"/>
 
 ## Popup Options
 
@@ -47,7 +54,3 @@ Sample green circle at world center with radius of 20 blocks.
   ]
 }
 ```
-
-## What it looks like
-
-![image](https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/45dc29b1-3a46-4f8f-9573-66531dd6b5d5)

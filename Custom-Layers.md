@@ -1,18 +1,30 @@
+<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/2398dddd-7894-4bb2-ab04-e7dd82dad42e"
+width="300" align="right"
+alt="Example json is at the bottom of the page"
+title="Example json is at the bottom of the page">
+
 You have the ability to add your own custom layers. Each layer is a json file that contains markers to be displayed on the map.
 
 Layer json files are location in `ModConfig/world-id/LiveMap/web/data/markers/` and each layer will need an entry in `ModConfig/world-id/LiveMap/web/data/settings.json`. The entry will be the layer's filename without the .json extension.
 
-Example of the three layers (players.json, spawn.json, and claims.json) in the layers array in settings.json would look like this:
+Example of three layers (players.json, spawn.json, and claims.json) in the layers array in settings.json would look like this:
 
 ```json
-"markers": [
-"players",
-"spawn",
-"test"
-]
+{
+  "markers": [
+    "players",
+    "spawn",
+    "claims"
+  ]
+}
 ```
 
+> [!NOTE]
+> The order in the array is their order in the control list
+
 See the [[File-Structure]] page to learn more.
+
+<br clear="right"/>
 
 ### Custom Layer
 
@@ -60,7 +72,3 @@ Sample of a layer containing cool shapes.
   ]
 }
 ```
-
-### What it looks like
-
-![image](https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/2398dddd-7894-4bb2-ab04-e7dd82dad42e)

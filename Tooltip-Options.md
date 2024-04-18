@@ -1,4 +1,11 @@
+<img src="https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/4a9f276a-d6ef-41e7-b6a0-0aff080337b1"
+width="300" align="right"
+alt="Example json is at the bottom of the page"
+title="Example json is at the bottom of the page">
+
 The tooltip is used to display small texts on top of map layers.
+
+<br clear="right"/>
 
 ## Tooltip Options
 
@@ -42,7 +49,3 @@ Sample green circle at world center with radius of 20 blocks.
   ]
 }
 ```
-
-## What it looks like
-
-![image](https://github.com/BillyGalbreath/VS-LiveMap/assets/332527/4a9f276a-d6ef-41e7-b6a0-0aff080337b1)
