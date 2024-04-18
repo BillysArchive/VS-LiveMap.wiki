@@ -5,6 +5,8 @@ title="Example json is at the bottom of the page">
 
 The ellipse marker is used to draw ellipse overlays on the map.
 
+You can make perfect circles with the [[Circle Marker]].
+
 <br clear="right"/>
 
 ## Ellipse

@@ -5,6 +5,8 @@ title="Example json is at the bottom of the page">
 
 The circle marker is used to draw circle overlays on the map.
 
+You can make distorted circles with the [[Ellipse Marker]].
+
 <br clear="right"/>
 
 ## Circle

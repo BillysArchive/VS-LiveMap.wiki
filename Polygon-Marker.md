@@ -7,7 +7,7 @@ The polygon marker is used to draw polygon overlays on the map.
 
 This is mostly used to show more complex shaped areas/sections of the world such as protected claims, cities, nations, etc.
 
-You can make more basic shapes with the [[Rectangle-Marker]].
+You can make more basic shapes with the [[Rectangle Marker]].
 
 <br clear="right"/>
 

@@ -5,6 +5,8 @@ title="Example json is at the bottom of the page">
 
 The polyline marker is used to draw polyline overlays on the map.
 
+You can fill in these polyline shapes with the [[Polygon Marker]].
+
 <br clear="right"/>
 
 ## Polyline

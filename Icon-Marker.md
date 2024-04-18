@@ -7,6 +7,8 @@ The icon marker is used to display clickable/draggable icons on the map.
 
 This is mostly used to mark specific points in the world such as players, translocators, traders, cities, etc.
 
+You can highlight entire areas instead of just a point with the [[Polygon Marker]].
+
 <br clear="right"/>
 
 ## Icon

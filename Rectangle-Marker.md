@@ -7,7 +7,7 @@ The rectangle marker is used to draw rectangle overlays on the map.
 
 This is mostly used to show specific areas/sections of the world such as protected claims, cities, nations, etc.
 
-You can make more detailed shapes with the [[Polygon-Marker]].
+You can make more detailed shapes with the [[Polygon Marker]].
 
 <br clear="right"/>
 
