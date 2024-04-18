@@ -42,7 +42,7 @@ This is mostly used to show specific areas/sections of the world such as protect
 
 ## Rectangle Example
 
-Sample rectangle that's 150x100 blocks in size.
+A screenshot of this example is shown at the top of this page.
 
 ```json
 {
