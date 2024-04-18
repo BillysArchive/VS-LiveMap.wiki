@@ -1,15 +1,15 @@
-The ellipse marker is used to draw ellipses on the map.
+The ellipse marker is used to draw ellipse overlays on the map.
 
 ## Ellipse
 
-| key     | type                                              | default     | description                                                                  |
-|---------|---------------------------------------------------|-------------|------------------------------------------------------------------------------|
-| type    | string                                            | `'ellipse'` | **(required)** Type identifier for marker                                    |
-| id      | string                                            | `null`      | **(required)** Unique id for the ellipse                                     |
-| point   | [[Point]]                                         | `null`      | **(required)** Absolute world coordinate for ellipse (not relative to spawn) |
-| options | [Ellipse Options](Ellipse-Marker#ellipse-options) | `null`      | Optional settings for the ellipse                                            |
-| tooltip | [[Tooltip Options]]                               | `null`      | Optional tooltip settings for the ellipse                                    |
-| popup   | [[Popup Options]]                                 | `null`      | Optional popup settings for the ellipse                                      |
+| key     | type                                                   | default     | description                                                                  |
+|---------|--------------------------------------------------------|-------------|------------------------------------------------------------------------------|
+| type    | string                                                 | `'ellipse'` | **(required)** Type identifier for marker                                    |
+| id      | string                                                 | `null`      | **(required)** Unique id for the ellipse                                     |
+| point   | [[Point]]                                              | `null`      | **(required)** Absolute world coordinate for ellipse (not relative to spawn) |
+| options | [Ellipse&nbsp;Options](Ellipse-Marker#ellipse-options) | `null`      | Optional settings for the ellipse                                            |
+| tooltip | [Tooltip&nbsp;Options](Tooltip-Options)                | `null`      | Optional tooltip settings for the ellipse                                    |
+| popup   | [Popup&nbsp;Options](Popup-Options)                    | `null`      | Optional popup settings for the ellipse                                      |
 
 ## Ellipse Options
 
@@ -40,19 +40,19 @@ Sample green circle at world center with radius of 20 blocks.
 
 ```json
 {
-  "id": "example_marker",
-  "label": "Example Ellipse",
-  "markers": [
-    {
-      "type": "ellipse",
-      "id": "unique_id_001",
-      "point": [512000, 512000],
-      "options": {
-        "radii": [30, 100],
-        "tilt": 30
-      }
-    }
-  ]
+    "id": "example_marker",
+    "label": "Example Ellipse",
+    "markers": [
+        {
+            "type": "ellipse",
+            "id": "unique_id_001",
+            "point": [512000, 512000],
+            "options": {
+                "radii": [30, 100],
+                "tilt": 30
+            }
+        }
+    ]
 }
 ```
 

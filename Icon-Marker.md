@@ -1,15 +1,15 @@
-﻿The circle marker is used to draw circles on the map.
+﻿The icon marker is used to display clickable/draggable icons on the map.
 
 ## Icon
 
-| key     | type                                     | default  | description                                                               |
-|---------|------------------------------------------|----------|---------------------------------------------------------------------------|
-| type    | string                                   | `'icon'` | **(required)** Type identifier for marker                                 |
-| id      | string                                   | `null`   | **(required)** Unique id for the the icon                                 |
-| point   | [[Point]]                                | `null`   | **(required)** Absolute world coordinate for icon (not relative to spawn) |
-| options | [Icon Options](Icon-Marker#icon-options) | `null`   | Optional settings for the icon                                            |
-| tooltip | [[Tooltip Options]]                      | `null`   | Optional tooltip settings for the icon                                    |
-| popup   | [[Popup Options]]                        | `null`   | Optional popup settings for the icon                                      |
+| key     | type                                          | default  | description                                                               |
+|---------|-----------------------------------------------|----------|---------------------------------------------------------------------------|
+| type    | string                                        | `'icon'` | **(required)** Type identifier for marker                                 |
+| id      | string                                        | `null`   | **(required)** Unique id for the the icon                                 |
+| point   | [[Point]]                                     | `null`   | **(required)** Absolute world coordinate for icon (not relative to spawn) |
+| options | [Icon&nbsp;Options](Icon-Marker#icon-options) | `null`   | Optional settings for the icon                                            |
+| tooltip | [Tooltip&nbsp;Options](Tooltip-Options)       | `null`   | Optional tooltip settings for the icon                                    |
+| popup   | [Popup&nbsp;Options](Popup-Options)           | `null`   | Optional popup settings for the icon                                      |
 
 ## Icon Options
 
@@ -53,25 +53,25 @@ Sample of a spawn icon.
 
 ```json
 {
-  "id": "example_spawn",
-  "label": "Example Spawn",
-  "markers": [
-    {
-      "type": "icon",
-      "id": "spawn_icon",
-      "point": [512000, 512000],
-      "options": {
-        "iconUrl": "images/spawn.png",
-        "iconSize": [16, 16],
-        "iconAnchor": [8, 8]
-      },
-      "tooltip": {
-        "content": "Spawn",
-        "direction": "top",
-        "offset": [0, -8]
-      }
-    }
-  ]
+    "id": "example_spawn",
+    "label": "Example Spawn",
+    "markers": [
+        {
+            "type": "icon",
+            "id": "spawn_icon",
+            "point": [512000, 512000],
+            "options": {
+                "iconUrl": "images/spawn.png",
+                "iconSize": [16, 16],
+                "iconAnchor": [8, 8]
+            },
+            "tooltip": {
+                "content": "Spawn",
+                "direction": "top",
+                "offset": [0, -8]
+            }
+        }
+    ]
 }
 ```
 

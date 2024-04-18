@@ -1,15 +1,15 @@
-The circle marker is used to draw circles on the map.
+The circle marker is used to draw circle overlays on the map.
 
 ## Circle
 
-| key     | type                                           | default    | description                                                                 |
-|---------|------------------------------------------------|------------|-----------------------------------------------------------------------------|
-| type    | string                                         | `'circle'` | **(required)** Type identifier for marker                                   |
-| id      | string                                         | `null`     | **(required)** Unique id for the circle                                     |
-| point   | [[Point]]                                      | `null`     | **(required)** Absolute world coordinate for circle (not relative to spawn) |
-| options | [Circle Options](Circle-Marker#circle-options) | `null`     | Optional settings for the circle                                            |
-| tooltip | [[Tooltip Options]]                            | `null`     | Optional tooltip settings for the circle                                    |
-| popup   | [[Popup Options]]                              | `null`     | Optional popup settings for the circle                                      |
+| key     | type                                                | default    | description                                                                 |
+|---------|-----------------------------------------------------|------------|-----------------------------------------------------------------------------|
+| type    | string                                              | `'circle'` | **(required)** Type identifier for marker                                   |
+| id      | string                                              | `null`     | **(required)** Unique id for the circle                                     |
+| point   | [[Point]]                                           | `null`     | **(required)** Absolute world coordinate for circle (not relative to spawn) |
+| options | [Circle&nbsp;Options](Circle-Marker#circle-options) | `null`     | Optional settings for the circle                                            |
+| tooltip | [Tooltip&nbsp;Options](Tooltip-Options)             | `null`     | Optional tooltip settings for the circle                                    |
+| popup   | [Popup&nbsp;Options](Popup-Options)                 | `null`     | Optional popup settings for the circle                                      |
 
 ## Circle Options
 
@@ -39,24 +39,24 @@ Sample green circle at world center with radius of 20 blocks.
 
 ```json
 {
-  "id": "example_marker",
-  "label": "Example Circle",
-  "markers": [
-    {
-      "type": "circle",
-      "id": "unique_id_001",
-      "point": [512000, 512000],
-      "options": {
-        "radius": 20,
-        "color": "#00FF00"
-      },
-      "tooltip": {
-        "content": "This is a green circle",
-        "direction": "top",
-        "offset": [0, -20]
-      }
-    }
-  ]
+    "id": "example_marker",
+    "label": "Example Circle",
+    "markers": [
+        {
+            "type": "circle",
+            "id": "unique_id_001",
+            "point": [512000, 512000],
+            "options": {
+                "radius": 20,
+                "color": "#00FF00"
+            },
+            "tooltip": {
+                "content": "This is a green circle",
+                "direction": "top",
+                "offset": [0, -20]
+            }
+        }
+    ]
 }
 ```
 
