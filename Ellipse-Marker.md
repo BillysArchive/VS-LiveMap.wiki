@@ -8,14 +8,14 @@ You can make perfect circles with the [[Circle Marker]].
 
 ## Ellipse
 
-| key         | type                                                   | default     | description                                                                  |
-|-------------|--------------------------------------------------------|-------------|------------------------------------------------------------------------------|
-| `"type"`    | string                                                 | `"ellipse"` | **(required)** Type identifier for marker                                    |
-| `"id"`      | string                                                 | `null`      | **(required)** Unique id for the ellipse                                     |
-| `"point"`   | [[Point]]                                              | `null`      | **(required)** Absolute world coordinate for ellipse (not relative to spawn) |
-| `"options"` | [Ellipse&nbsp;Options](Ellipse-Marker#ellipse-options) | `null`      | Optional settings for the ellipse                                            |
-| `"tooltip"` | [Tooltip&nbsp;Options](Tooltip-Options)                | `null`      | Optional tooltip settings for the ellipse                                    |
-| `"popup"`   | [Popup&nbsp;Options](Popup-Options)                    | `null`      | Optional popup settings for the ellipse                                      |
+| key         | type                                                   | default     | description                                                                                |
+|-------------|--------------------------------------------------------|-------------|--------------------------------------------------------------------------------------------|
+| `"type"`    | string                                                 | `"ellipse"` | **(required)** Type identifier for marker                                                  |
+| `"id"`      | string                                                 | `null`      | **(required)** Unique id for the ellipse                                                   |
+| `"point"`   | [[Point]]                                              | `null`      | **(required)** Absolute (not relative to spawn) world coordinates for the ellipse's center |
+| `"options"` | [Ellipse&nbsp;Options](Ellipse-Marker#ellipse-options) | `null`      | Optional settings for the ellipse                                                          |
+| `"tooltip"` | [Tooltip&nbsp;Options](Tooltip-Options)                | `null`      | Optional tooltip settings for the ellipse                                                  |
+| `"popup"`   | [Popup&nbsp;Options](Popup-Options)                    | `null`      | Optional popup settings for the ellipse                                                    |
 
 ## Ellipse Options
 

@@ -10,14 +10,14 @@ You can make more detailed shapes with the [[Polygon Marker]].
 
 ## Rectangle
 
-| key         | type                                                         | default       | description                                                                     |
-|-------------|--------------------------------------------------------------|---------------|---------------------------------------------------------------------------------|
-| `"type"`    | string                                                       | `"rectangle"` | **(required)** Type identifier for marker                                       |
-| `"id"`      | string                                                       | `null`        | **(required)** Unique id for the rectangle                                      |
-| `"point"`   | [[Point](Point), [Point](Point)]                             | `null`        | **(required)** Absolute world coordinates for rectangle (not relative to spawn) |
-| `"options"` | [Rectangle&nbsp;Options](Rectangle-Marker#rectangle-options) | `null`        | Optional settings for the rectangle                                             |
-| `"tooltip"` | [Tooltip&nbsp;Options](Tooltip-Options)                      | `null`        | Optional tooltip settings for the rectangle                                     |
-| `"popup"`   | [Popup&nbsp;Options](Popup-Options)                          | `null`        | Optional popup settings for the rectangle                                       |
+| key         | type                                                         | default       | description                                                                                            |
+|-------------|--------------------------------------------------------------|---------------|--------------------------------------------------------------------------------------------------------|
+| `"type"`    | string                                                       | `"rectangle"` | **(required)** Type identifier for marker                                                              |
+| `"id"`      | string                                                       | `null`        | **(required)** Unique id for the rectangle                                                             |
+| `"point"`   | [[Point](Point), [Point](Point)]                             | `null`        | **(required)** Absolute (not relative to spawn) world coordinates for the rectangle's opposing corners |
+| `"options"` | [Rectangle&nbsp;Options](Rectangle-Marker#rectangle-options) | `null`        | Optional settings for the rectangle                                                                    |
+| `"tooltip"` | [Tooltip&nbsp;Options](Tooltip-Options)                      | `null`        | Optional tooltip settings for the rectangle                                                            |
+| `"popup"`   | [Popup&nbsp;Options](Popup-Options)                          | `null`        | Optional popup settings for the rectangle                                                              |
 
 ## Rectangle Options
 

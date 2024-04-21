@@ -10,14 +10,14 @@ You can highlight entire areas instead of just a point with the [[Polygon Marker
 
 ## Icon
 
-| key         | type                                          | default  | description                                                               |
-|-------------|-----------------------------------------------|----------|---------------------------------------------------------------------------|
-| `"type"`    | string                                        | `"icon"` | **(required)** Type identifier for marker                                 |
-| `"id"`      | string                                        | `null`   | **(required)** Unique id for the the icon                                 |
-| `"point"`   | [[Point]]                                     | `null`   | **(required)** Absolute world coordinate for icon (not relative to spawn) |
-| `"options"` | [Icon&nbsp;Options](Icon-Marker#icon-options) | `null`   | Optional settings for the icon                                            |
-| `"tooltip"` | [Tooltip&nbsp;Options](Tooltip-Options)       | `null`   | Optional tooltip settings for the icon                                    |
-| `"popup"`   | [Popup&nbsp;Options](Popup-Options)           | `null`   | Optional popup settings for the icon                                      |
+| key         | type                                          | default  | description                                                                             |
+|-------------|-----------------------------------------------|----------|-----------------------------------------------------------------------------------------|
+| `"type"`    | string                                        | `"icon"` | **(required)** Type identifier for marker                                               |
+| `"id"`      | string                                        | `null`   | **(required)** Unique id for the the icon                                               |
+| `"point"`   | [[Point]]                                     | `null`   | **(required)** Absolute (not relative to spawn) world coordinates for the icon's anchor |
+| `"options"` | [Icon&nbsp;Options](Icon-Marker#icon-options) | `null`   | Optional settings for the icon                                                          |
+| `"tooltip"` | [Tooltip&nbsp;Options](Tooltip-Options)       | `null`   | Optional tooltip settings for the icon                                                  |
+| `"popup"`   | [Popup&nbsp;Options](Popup-Options)           | `null`   | Optional popup settings for the icon                                                    |
 
 ## Icon Options
 
