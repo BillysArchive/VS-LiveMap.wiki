@@ -14,7 +14,7 @@ Congratulations! LiveMap is now installed on your server \o/
 
 You might notice that your map is empty at this point, and this is normal. The server needs an admin to do a couple of things before you start to see some map tiles.
 
-1. Install the mod on your client in order to run the [`.livemap colormap`](Commands#colormap) client command to generate a [`colormap`](Colormap-Yml).
+1. Install livemap, configlib, and imgui on your client in order to generate a [`colormap`](Colormap-Yml).
 2. You can now start a fullrender with the [`/livemap fullrender`](Commands#fullrender) server command.
 
 The fullrender may take a while depending on the size of your world, so be patient. You can enable debug logs in the livemap.yml config if you'd like to watch the progress.
