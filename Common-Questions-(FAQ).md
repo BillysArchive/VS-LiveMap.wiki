@@ -11,7 +11,7 @@
 > * The port you configured is already in use. Just pick another, or free up the port before use.
 > * The port you picked is a reserved port (1-1024). You will need elevated permissions to use these ports, which is highly discouraged (for 
 security reasons). Instead, use a higher port and setup a reverse proxy to route to a lower one.
-> * Your OS has overly sensitive security restrictions (look at you, Windows Server) and requires _any_ port usage to have elevated permissions. See previous bullet for recommendations.
+> * Your OS has overly sensitive security restrictions (looking at you, Windows Server) and requires _any_ port usage to have elevated permissions. See previous bullet for recommendations.
 
 ### Why not use HTTPS mode?
 > It isn't as easy as just flipping a switch. HTTPS mode requires additional setup of an SSL certificate, and it is not a trivial task. For those that know what they are doing, there is always the option for external web server or a reverse proxy where you can setup your own SSL certs and use HTTPS mode.
