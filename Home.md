@@ -1,4 +1,4 @@
-![LiveMap](https://raw.githubusercontent.com/BillyGalbreath/VS-LiveMap/master/web/public/images/og.webp)
+![LiveMap](https://raw.githubusercontent.com/BillyGalbreath/VS-LiveMap/master/.github/images/og.webp)
 
 # LiveMap
 
