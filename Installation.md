@@ -14,7 +14,7 @@ Congratulations! LiveMap is now installed on your server \o/
 
 You might notice that your map is empty (blue background) at this point, and this is normal. The server needs an admin to do a couple of things before you start to see some map tiles.
 
-1. Install LiveMap on your client and run the `/livemap colormap` command to generate a [`colormap`](Colormap-Json).
+1. Install LiveMap on your client and run the [`/livemap colormap`](Commands#colormap) command to generate a [`colormap`](Colormap-Json).
 2. You can now start a fullrender with the [`/livemap fullrender`](Commands#fullrender) command.
 
 The fullrender may take a while depending on the size of your world, so be patient. You can enable debug logs in the livemap.json config if you'd like to watch the progress, or use the `/livemap status` command.
