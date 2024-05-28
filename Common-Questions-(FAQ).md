@@ -1,7 +1,7 @@
 ### Why is my map blank? I only see a blue background.
 > The map can only show regions that have been rendered. Regions only get rendered when they are saved. Do a `/livemap fullrender` to render _all_ the world's regions that have been generated.
-
-If you still don't see any tiles generating, then you likely forgot to generate a [`colormap`](Colormap-Json). Do this first before running the fullrender.
+> 
+> If you still don't see any tiles generating, then you likely forgot to generate a [`colormap`](Colormap-Json). Do this first before running the fullrender.
 
 ### I only see a small part of the world / There are holes or missing chunks in the map
 > The map cannot render chunks that do not exist. Try the `/wgen pregen` command to generate more chunks, or have your players explore the world more.
