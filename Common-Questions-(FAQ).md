@@ -14,7 +14,7 @@ security reasons). Instead, use a higher port and setup a reverse proxy to route
 > * Your OS has overly sensitive security restrictions (look at you, Windows Server) and requires _any_ port usage to have elevated permissions. See previous bullet for recommendations.
 
 ### Why not use HTTPS mode?
-> It isn't as easy as just flipping a switch. HTTPS mode requires additional setup of an SSL certificate, and it is not a trivial task. For those that know what they are doing, there is always the option for external web server or a reverse proxy.
+> It isn't as easy as just flipping a switch. HTTPS mode requires additional setup of an SSL certificate, and it is not a trivial task. For those that know what they are doing, there is always the option for external web server or a reverse proxy where you can setup your own SSL certs and use HTTPS mode.
 
 ### What about feature X or issue Y or suggestion Z?
 > This mod is still in the very early stages of development, so nothing is certain yet. Just give me some time ^_^
